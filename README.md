@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Youssef%20Shaher&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Student%20%7C%20Developer%20%7C%20Builder&descAlignY=55&descSize=18" width="100%"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&width=600&height=80&lines=Building+cool+things+one+commit+at+a+time+%F0%9F%9A%80;Security+%7C+Fullstack+%7C+Systems+%7C+3D+Printing+%F0%9F%96%A8%EF%B8%8F)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&width=750&height=80&lines=Building+cool+things+one+commit+at+a+time+%F0%9F%9A%80;Security+%7C+Fullstack+%7C+Systems+%7C+3D+Printing+%F0%9F%96%A8%EF%B8%8F)](https://git.io/typing-svg)
 
 </div>
 
@@ -25,7 +25,7 @@
 ### 💻 Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
@@ -55,20 +55,24 @@
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=YoussefShaher&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_radius=12"/>
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YoussefShaher&layout=compact&langs_count=8&theme=tokyonight&border_radius=12"/>
+![Repos](https://img.shields.io/badge/Public%20Repos-12-58A6FF?style=for-the-badge&logo=github&logoColor=white)
+![Joined](https://img.shields.io/badge/Joined%20GitHub-May%202026-brightgreen?style=for-the-badge&logo=github&logoColor=white)
+![Stars](https://img.shields.io/badge/Stars%20Earned-1-yellow?style=for-the-badge&logo=github&logoColor=white)
+![Contributions](https://img.shields.io/badge/Total%20Contributions-69-orange?style=for-the-badge&logo=github&logoColor=white)
 
 </div>
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=YoussefShaher&theme=tokyonight&border_radius=12&date_format=M%20j%5B%2C%20Y%5D)](https://git.io/streak-stats)
+| 📁 Repositories | ⭐ Stars | 🔥 Contributions | 📅 Member Since |
+|:-:|:-:|:-:|:-:|
+| 12 | 1 | 69 | May 2026 |
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
+
 
 | 🏆 Project | 📝 Description | 🔧 Stack |
 |---|---|---|
@@ -87,16 +91,6 @@
 
 ---
 
-## 🤝 Connect With Me
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-YoussefShaher-181717?style=for-the-badge&logo=github)](https://github.com/YoussefShaher)
-[![Email](https://img.shields.io/badge/Email-Drop%20a%20message-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your-email@example.com)
-
-</div>
-
----
 
 <div align="center">
 
